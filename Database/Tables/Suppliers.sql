@@ -17,14 +17,14 @@ CREATE TABLE [dbo].[Suppliers] (
 
 GO
 
-CREATE NONCLUSTERED INDEX [CompanyName]
-    ON [dbo].[Suppliers]([CompanyName] ASC);
+CREATE NONCLUSTERED INDEX [PostalCode]
+    ON [dbo].[Suppliers]([PostalCode] ASC);
 
 
 GO
 
-CREATE NONCLUSTERED INDEX [PostalCode]
-    ON [dbo].[Suppliers]([PostalCode] ASC);
+CREATE NONCLUSTERED INDEX [CompanyName]
+    ON [dbo].[Suppliers]([CompanyName] ASC);
 
 
 GO

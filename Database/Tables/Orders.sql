@@ -22,18 +22,6 @@ CREATE TABLE [dbo].[Orders] (
 
 GO
 
-CREATE NONCLUSTERED INDEX [EmployeeID]
-    ON [dbo].[Orders]([EmployeeID] ASC);
-
-
-GO
-
-CREATE NONCLUSTERED INDEX [ShippersOrders]
-    ON [dbo].[Orders]([ShipVia] ASC);
-
-
-GO
-
 CREATE NONCLUSTERED INDEX [CustomersOrders]
     ON [dbo].[Orders]([CustomerID] ASC);
 
@@ -66,6 +54,18 @@ GO
 
 CREATE NONCLUSTERED INDEX [ShipPostalCode]
     ON [dbo].[Orders]([ShipPostalCode] ASC);
+
+
+GO
+
+CREATE NONCLUSTERED INDEX [EmployeeID]
+    ON [dbo].[Orders]([EmployeeID] ASC);
+
+
+GO
+
+CREATE NONCLUSTERED INDEX [ShippersOrders]
+    ON [dbo].[Orders]([ShipVia] ASC);
 
 
 GO

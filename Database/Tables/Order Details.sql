@@ -15,14 +15,8 @@ CREATE TABLE [dbo].[Order Details] (
 
 GO
 
-CREATE NONCLUSTERED INDEX [ProductsOrder_Details]
+CREATE NONCLUSTERED INDEX [ProductID]
     ON [dbo].[Order Details]([ProductID] ASC);
-
-
-GO
-
-CREATE NONCLUSTERED INDEX [OrdersOrder_Details]
-    ON [dbo].[Order Details]([OrderID] ASC);
 
 
 GO
@@ -33,8 +27,14 @@ CREATE NONCLUSTERED INDEX [OrderID]
 
 GO
 
-CREATE NONCLUSTERED INDEX [ProductID]
+CREATE NONCLUSTERED INDEX [ProductsOrder_Details]
     ON [dbo].[Order Details]([ProductID] ASC);
+
+
+GO
+
+CREATE NONCLUSTERED INDEX [OrdersOrder_Details]
+    ON [dbo].[Order Details]([OrderID] ASC);
 
 
 GO
